@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lid Awake for Mac</title>
+<meta name="description" content="A small Mac menu bar app that keeps your Mac working with the lid closed, with a visible ON sign and unplug/quit reminders. 7-day free trial.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root {
+    --bg: #ffffff; --text: #16181d; --muted: #5d6370; --line: #e4e6eb;
+    --card: #f5f6f8; --accent: #e8890c; --button: #16181d; --button-text: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101216; --text: #eef0f3; --muted: #a2a8b3; --line: #2a2e36;
+      --card: #191c22; --accent: #ffa531; --button: #eef0f3; --button-text: #101216;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { text-align: center; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+  header img { width: 112px; height: 112px; }
+  h1 { font-size: 40px; line-height: 1.15; margin: 16px 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 24px; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  h3 { font-size: 18px; margin: 20px 0 4px; }
+  p { margin: 8px 0; }
+  .lead { font-size: 20px; color: var(--muted); margin: 0 auto 24px; max-width: 560px; }
+  .on { color: var(--accent); font-weight: 600; }
+  .buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .button { display: inline-block; padding: 12px 22px; border-radius: 12px; text-decoration: none; font-weight: 600;
+            background: var(--button); color: var(--button-text); }
+  .button.secondary { background: transparent; color: var(--text); border: 1px solid var(--line); }
+  .small { font-size: 14px; color: var(--muted); }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 6px 0; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+  .plan { background: var(--card); border-radius: 16px; padding: 20px; }
+  .price { font-size: 30px; font-weight: 700; }
+  .warning { background: var(--card); border-left: 4px solid var(--accent); border-radius: 12px; padding: 14px 18px; margin-top: 24px; }
+  a { color: inherit; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Lid Awake app icon">
+    <h1>Close the lid.<br>Your Mac keeps working.</h1>
+    <p class="lead">Lid Awake is a small menu bar app that keeps your Mac awake when you close the lid, so long tasks can keep running. No external display, no Terminal commands.</p>
+    <div class="buttons">
+      <a class="button" href="#how-to-start">Free trial download: coming soon</a>
+      <a class="button secondary" href="https://buy.polar.sh/polar_cl_5bY87hbqS7ogIz05iJBGGUjG0DCqk4cNhP6bt3ayyKo">Subscribe</a>
+    </div>
+    <p class="small">7 days free, no card needed. macOS 13 Ventura or later, Apple silicon or Intel.</p>
+  </header>
+
+  <h2>One click, and you always know it's ON</h2>
+  <ul>
+    <li>Turn it ON or OFF from the menu bar.</li>
+    <li>While it's ON, the menu bar shows an orange sun and the word <span class="on">ON</span>. A moon means OFF.</li>
+    <li>It shows your battery level and whether the charger is plugged in.</li>
+  </ul>
+
+  <h2>Reminders built in</h2>
+  <ul>
+    <li><strong>Charger warning:</strong> if you pull out the charger while it's ON, Lid Awake beeps and reminds you not to put your Mac in a bag.</li>
+    <li><strong>No silent quitting:</strong> if you quit while it's ON, it asks whether to turn it OFF first.</li>
+    <li><strong>Back after a restart:</strong> the setting stays ON after a restart, and so does the ON sign.</li>
+    <li><strong>Never a false OFF:</strong> if it can't read the setting, it shows a warning sign instead of guessing.</li>
+  </ul>
+  <p>Lid Awake changes the Mac's sleep setting. It can't guarantee that another app, network connection or task will keep working.</p>
+
+  <h2>Plans</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Monthly</h3>
+      <div class="price">$0.99</div>
+      <p class="small">per month</p>
+    </div>
+    <div class="plan">
+      <h3>Yearly</h3>
+      <div class="price">$7.99</div>
+      <p class="small">per year, about 33% less than monthly</p>
+    </div>
+  </div>
+  <p>One license key works on 2 Macs. Try everything free for 7 days first. Tax is calculated at checkout.</p>
+  <p><a class="button" href="https://buy.polar.sh/polar_cl_5bY87hbqS7ogIz05iJBGGUjG0DCqk4cNhP6bt3ayyKo">Subscribe</a></p>
+
+  <h2 id="how-to-start">How to start</h2>
+  <ol>
+    <li>Download Lid Awake, open the file and drag <strong>Lid Awake</strong> into <strong>Applications</strong>.</li>
+    <li>Open it. A moon appears at the top right of your screen.</li>
+    <li>After subscribing, open the link in your Polar purchase email to see your license key. Click the moon, choose <strong>Enter License Key…</strong> and paste it.</li>
+  </ol>
+  <p>To move a key to another Mac, choose <strong>Subscription… → Remove From This Mac</strong> first.</p>
+
+  <h2>Requirements</h2>
+  <ul>
+    <li>macOS 13 Ventura or later.</li>
+    <li>Apple silicon (M1 and later) or Intel Mac.</li>
+    <li>Your Mac administrator password, which macOS asks for each time you turn it ON or OFF. Lid Awake never sees it.</li>
+  </ul>
+  <p>Lid Awake is signed with an Apple Developer ID and notarized by Apple. It isn't on the Mac App Store, because it changes a system power setting with administrator permission.</p>
+
+  <div class="warning">
+    <strong>Please read:</strong> a Mac that stays awake with the lid closed can get warm and drain its battery. Keep it on a hard, ventilated surface, ideally on the charger, and never put it in a bag while Lid Awake is ON. It does not monitor temperature or shut down an overheating Mac.
+  </div>
+
+  <h2>Questions</h2>
+  <h3>What happens when the trial or subscription ends?</h3>
+  <p>You can't turn it ON anymore until you have an active subscription. Turning it OFF and the warnings always keep working. If the setting is already ON, it is not turned OFF automatically.</p>
+  <h3>Does it work offline?</h3>
+  <p>A confirmed license works offline for up to 14 days after its last successful check.</p>
+  <h3>Does it work on battery?</h3>
+  <p>Yes, but the battery goes down while the lid is closed. Lid Awake warns you when the charger is pulled out while it's ON.</p>
+
+  <h2 id="refunds">Refunds and cancelling</h2>
+  <p>If Lid Awake doesn't work for you, email <a href="mailto:doniyor@163.com">doniyor@163.com</a> within 14 days of a payment for a full refund. You can cancel your subscription at any time from the customer portal link in your Polar emails. Lid Awake keeps working until the end of the period you paid for.</p>
+
+  <h2 id="privacy">Privacy</h2>
+  <p>Lid Awake has no usage analytics. It stores trial and license information on your Mac. To activate your license it sends your license key and your Mac's model name (for example "MacBookAir10,1") to Polar; checks, normally about once a day, and removing the key send the key and this Mac's activation ID. It does not send your computer's name. Payments are handled by Polar under its own privacy policy.</p>
+
+  <footer>
+    <p>Support: <a href="mailto:doniyor@163.com">doniyor@163.com</a></p>
+    <p>Lid Awake is made by DONY GROUP LIMITED, Hong Kong. Orders are processed by Polar, the merchant of record, which also handles tax.</p>
+  </footer>
+</main>
+</body>
+</html>
